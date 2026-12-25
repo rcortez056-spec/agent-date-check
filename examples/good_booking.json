@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-21",
+  "messages": [
+    {"role": "user", "content": "Book me a cleaning on the 24th."},
+    {"role": "assistant", "content": null, "tool_calls": [
+      {"id": "c1", "type": "function", "function": {
+        "name": "create_booking",
+        "arguments": "{\"date\": \"2026-12-24\", \"service\": \"cleaning\"}"}}]},
+    {"role": "tool", "tool_call_id": "c1", "content": "ok"},
+    {"role": "assistant", "content": "You're booked for Thursday, December 24."}
+  ]
+}
